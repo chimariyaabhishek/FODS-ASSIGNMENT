@@ -1,0 +1,6 @@
+nums = list(map(int, input("Enter at least 12 numbers (space separated): ").split()))
+nums.sort()
+print("Sorted:", nums)
+print("Index 3-6:", nums[3:7])
+print("Index 6-9:", nums[6:10])
+print("Index 4-10:", nums[4:11])
